@@ -1,0 +1,2 @@
+model,split,n_examples,accuracy,macro_f1,loss,provenance
+answerdotai/ModernBERT-base,IMDb official test,25000,0.94,0.9399970933631978,0.33331000804901123,original notebook saved output; not rerun
